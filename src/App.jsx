@@ -8,6 +8,7 @@ import AddProject from "./pages/AddProject";
 import AllProjects from "./pages/AllProjects";
 import UpdateProject from "./pages/UpdateProject";
 import AddBlog from "./pages/AddBlog";
+import UpdateBlog from "./pages/UpdateBlog";
 import AllBlogs from "./pages/AllBlogs";
 import AllTestimonials from "./pages/AllTestimonials";
 import AddTestimonail from "./pages/AddTestimonail";
@@ -33,6 +34,7 @@ const App = () => {
           <Route path="/updateProject/:id" element={<UpdateProject />} />
           <Route path="/allBlogs" element={<AllBlogs />} />
           <Route path="/addBlog" element={<AddBlog />} />
+          <Route path="/updateBlog/:id" element={<UpdateBlog />} />
           <Route path="/allTestimonials" element={<AllTestimonials />} />
           <Route path="/addTestimonial" element={<AddTestimonail />} />
           <Route path="/allFaq" element={<AllFaq />} />

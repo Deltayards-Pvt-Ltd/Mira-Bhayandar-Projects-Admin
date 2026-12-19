@@ -89,13 +89,22 @@ const AllBlogs = () => {
                     </td>
                     <td className="whitespace-nowrap">{blog.writer}</td>
                     <td className="text-right">
-                      <button
-                        type="button"
-                        onClick={() => handleDelete(blog._id)}
-                        className="admin-btn-danger !py-1.5 !text-xs"
-                      >
-                        Delete
-                      </button>
+                      <div className="flex justify-end items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => navigate(`/updateBlog/${blog._id}`)}
+                          className="admin-btn-secondary !py-1.5 !text-xs"
+                        >
+                          Update
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleDelete(blog._id)}
+                          className="admin-btn-danger !py-1.5 !text-xs"
+                        >
+                          Delete
+                        </button>
+                      </div>
                     </td>
                   </tr>
                 ))}

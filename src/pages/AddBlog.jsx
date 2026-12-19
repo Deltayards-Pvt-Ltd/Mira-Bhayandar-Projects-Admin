@@ -10,6 +10,7 @@ const AddBlog = () => {
   const [formData, setFormData] = useState({
     title: "",
     tagline: "",
+    summary: "",
     content: "",
     writer: "",
   });
@@ -90,6 +91,19 @@ const AddBlog = () => {
             <p className="mt-1 text-xs text-gray-400">
               One short category or label for this post (optional).
             </p>
+          </div>
+
+          {/* Summary */}
+          <div>
+            <label className="block text-sm mb-2 text-white">Summary / Overview</label>
+            <textarea
+              name="summary"
+              value={formData.summary}
+              onChange={handleFormChange}
+              placeholder="Short overview for the blog card"
+              rows={3}
+              className="w-full text-white rounded-lg border border-gray-300 bg-gray-800 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
           </div>
 
           {/* Content */}
